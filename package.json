@@ -1,0 +1,19 @@
+{
+  "name": "dayisle-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "日屿 · 个人日常任务与习惯管理",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "ui": "node build.cjs",
+    "test": "node --test tests/model.test.cjs && node build.cjs && node tests/ui.cjs && node tests/layout.cjs && node tests/calendar-boundary.cjs",
+    "docs": "node docs.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "lucide": "1.8.0",
+    "marked": "17.0.5",
+    "playwright": "1.62.1",
+    "sharp": "0.35.6"
+  }
+}

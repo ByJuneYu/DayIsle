@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-%%HASH%%'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>日屿 · 日常任务</title>
+<style>%%STYLE%%</style>
+</head>
+<body>
+<svg width="0" height="0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute"><defs>%%SYMBOLS%%</defs></svg>
+<div id="layout">
+<aside id="sidebar" aria-label="主导航"></aside>
+<main id="main" tabindex="-1"><div id="view"><div class="loading">正在打开日屿…</div></div></main>
+</div>
+<dialog id="modal" aria-labelledby="dialog-heading"></dialog>
+<div id="popover" role="menu" popover="manual"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="error" role="alert" hidden></div>
+<script>%%BUNDLE%%</script>
+</body>
+</html>
